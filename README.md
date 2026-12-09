@@ -85,3 +85,14 @@ expense_tracker/
 **Alfred Njuguna**
 
 GitHub: https://github.com/AlfredNjuguna
+
+## Screenshots
+
+### Expense Tracker Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Add Expense
+![Add Expense](screenshots/add-expense.png)
+
+### Edit Expense
+![Edit Expense](screenshots/edit-expense.png)

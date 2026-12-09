@@ -20,6 +20,20 @@ A web-based expense tracking application built with Python and Django. It allows
 - Bootstrap
 - SQLite
 
+## Screenshots
+
+### Expense Tracker Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Add Expense
+
+![Add Expense](screenshots/add-expense.png)
+
+### Edit Expense
+
+![Edit Expense](screenshots/edit-expense.png)
+
 ## Getting Started
 
 ### 1. Clone the repository

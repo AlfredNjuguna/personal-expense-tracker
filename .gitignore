@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+env/
+ll_env/
+
+# Database
+db.sqlite3
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env

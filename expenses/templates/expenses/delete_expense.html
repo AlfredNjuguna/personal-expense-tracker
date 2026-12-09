@@ -1,0 +1,16 @@
+<h1>Delete Expense</h1>
+
+<p>
+    Are you sure you want to delete
+    <strong>{{ expense.description }} - Kes. {{ expense.amount }}</strong>?
+</p>
+
+<form method="post">
+    {% csrf_token %}
+
+    <button type="submit">Yes, Delete</button>
+</form>
+
+<p>
+    <a href="{% url 'expenses:index' %}">Cancel</a>
+</p>
